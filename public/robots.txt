@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hibachixpresscuyahogafalls.com/sitemap.xml
