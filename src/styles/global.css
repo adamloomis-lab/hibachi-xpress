@@ -304,7 +304,10 @@ p { margin: 0 0 1rem; }
 }
 .cookie p { margin:0; font-size:0.9rem; flex:1; min-width: 220px; }
 .cookie a { text-decoration: underline; }
+.cookie-btns { display:flex; gap:0.5rem; align-items:center; flex-shrink:0; }
 .cookie .btn { padding: 0.6rem 1.1rem; font-size: 0.82rem; }
+.btn-cookie-decline { background: transparent; color: #f2ede5; border: 1.5px solid rgba(242,237,229,0.45); border-radius: 999px; font: inherit; cursor: pointer; padding: 0.6rem 1.1rem; font-size: 0.82rem; transition: background 0.18s, border-color 0.18s; }
+.btn-cookie-decline:hover { background: rgba(242,237,229,0.12); border-color: rgba(242,237,229,0.7); }
 
 /* Legal pages */
 .prose { max-width: 760px; }
