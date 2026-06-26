@@ -49,8 +49,8 @@ export default function Footer() {
           </div>
           <span className="agency-credit">
             Site by{' '}
-            <a href="https://adamloomis.online" target="_blank" rel="noopener noreferrer">
-              adamloomis.online
+            <a href="https://adamloomismarketing.com" target="_blank" rel="noopener noreferrer">
+              Adam Loomis Marketing
             </a>
           </span>
         </div>
