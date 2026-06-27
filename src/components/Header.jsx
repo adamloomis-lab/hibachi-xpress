@@ -29,6 +29,7 @@ export default function Header() {
   }, [open])
 
   return (
+    <>
     <header className="site-header">
       <div className="wrap nav">
         <Link to="/" className="brand" aria-label={`${business.name} home`}>
@@ -57,9 +58,11 @@ export default function Header() {
           </button>
         </div>
       </div>
+    </header>
 
-      {/* Elevated mobile nav */}
-      <div
+    {/* Elevated mobile nav — sibling of <header> so the header's backdrop-filter
+        does not create a containing block that clamps these fixed overlays. */}
+    <div
         className={`mnav-backdrop${open ? ' open' : ''}`}
         hidden={!open}
         onClick={() => setOpen(false)}
@@ -114,6 +117,6 @@ export default function Header() {
           </div>
         </div>
       </div>
-    </header>
+    </>
   )
 }

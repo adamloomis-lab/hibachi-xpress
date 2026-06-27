@@ -589,7 +589,8 @@ p { margin: 0 0 1rem; }
   font-family: var(--font-display); font-weight: 400; text-transform: uppercase;
   font-size: 1.5rem; color: #fff; padding: 0.6rem 0; letter-spacing: -0.01em;
   border-bottom: 1px solid rgba(255,255,255,0.08);
-  opacity: 0; transform: translateX(16px);
+  /* visible by default (no opacity:0 latch on reopen); entrance is transform-only */
+  opacity: 1; transform: translateX(16px);
   transition: color 0.2s ease;
 }
 .mnav-panel.open .mnav-links a { animation: mnav-stagger 0.4s ease forwards; }
@@ -597,10 +598,12 @@ p { margin: 0 0 1rem; }
 .mnav-panel.open .mnav-links a:nth-child(2) { animation-delay: 0.14s; }
 .mnav-panel.open .mnav-links a:nth-child(3) { animation-delay: 0.20s; }
 .mnav-panel.open .mnav-links a:nth-child(4) { animation-delay: 0.26s; }
+/* When closed, settle links back to resting transform so the entrance re-arms on reopen */
+.mnav-panel:not(.open) .mnav-links a { transform: translateX(16px); animation: none; }
 .mnav-links a .arr { color: var(--red); transform: translateX(-6px); opacity: 0; transition: 0.2s ease; }
 .mnav-links a:hover, .mnav-links a.active { color: #ffb3bd; }
 .mnav-links a:hover .arr, .mnav-links a.active .arr { transform: translateX(0); opacity: 1; }
-@keyframes mnav-stagger { to { opacity: 1; transform: translateX(0); } }
+@keyframes mnav-stagger { from { transform: translateX(16px); } to { transform: translateX(0); } }
 .mnav-cta { display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1.5rem; }
 .mnav-cta .btn { width: 100%; }
 .mnav-foot { margin-top: auto; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.1rem; }
