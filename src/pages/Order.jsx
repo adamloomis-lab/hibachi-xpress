@@ -16,7 +16,7 @@ export default function Order() {
         <div className="wrap">
           <div className="eyebrow" style={{ color: '#ffb3bd' }}>Order Online</div>
           <h1>Start Your Order</h1>
-          <p>Order fresh hibachi straight from our kitchen for pickup or delivery — or use your favorite delivery app.</p>
+          <p>Order fresh hibachi straight from our kitchen for pickup or delivery, or use your favorite delivery app.</p>
           <div style={{ marginTop: '1.4rem', display: 'flex', gap: '0.8rem', flexWrap: 'wrap' }}>
             <a className="btn btn-primary" href={business.order.direct} target="_blank" rel="noopener">Order Online Now</a>
             <a className="btn btn-ghost" href={business.phoneHref}>Call to Order</a>
@@ -31,7 +31,7 @@ export default function Order() {
             <span className="op-badge">★ Official Online Ordering · No App Fees</span>
             <h2>Order Direct from Hibachi Xpress</h2>
             <p>
-              Order straight from our kitchen through our official ordering page — the fastest way to
+              Order straight from our kitchen through our official ordering page, the fastest way to
               get your hibachi, with no third-party markup. Pickup or delivery, all in one place.
             </p>
             <a className="btn btn-primary op-btn" href={business.order.direct} target="_blank" rel="noopener">
@@ -72,13 +72,13 @@ export default function Order() {
           <div className="info-card center" data-reveal style={{ marginTop: '2.4rem', maxWidth: 720, marginInline: 'auto' }}>
             <h3 style={{ marginBottom: '0.4rem' }}>Prefer to Call for Pickup?</h3>
             <p className="form-note" style={{ marginBottom: '1.1rem' }}>
-              Call ahead and your order will be ready in about 15–20 minutes at {business.address.street}.
+              Call ahead and your order will be ready in about 15-20 minutes at {business.address.street}.
             </p>
             <a className="btn btn-outline" href={business.phoneHref}>Call {business.phone}</a>
           </div>
 
           <p className="center form-note" style={{ marginTop: '1.6rem' }}>
-            Hours: Tue–Sun, 1:00 PM – 10:00 PM · Closed Mondays · <Link to="/menu">View the menu</Link>
+            Hours: Tue-Sun, 1:00 PM - 10:00 PM · Closed Mondays · <Link to="/menu">View the menu</Link>
           </p>
         </div>
       </section>

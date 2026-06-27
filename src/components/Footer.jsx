@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <div className="wordmark">Hibachi <span>Xpress</span></div>
-            <p>Authentic Japanese hibachi, grilled fresh to order in Cuyahoga Falls — steak, chicken, seafood, rice & veggies with our famous homemade YumYum sauce.</p>
+            <p>Authentic Japanese hibachi, grilled fresh to order in Cuyahoga Falls: steak, chicken, seafood, rice & veggies with our famous homemade YumYum sauce.</p>
           </div>
 
           <div>
@@ -33,8 +33,8 @@ export default function Footer() {
           <div>
             <h4>Hours</h4>
             <ul>
-              <li>Tue – Sun</li>
-              <li>1:00 PM – 10:00 PM</li>
+              <li>Tue - Sun</li>
+              <li>1:00 PM - 10:00 PM</li>
               <li>Monday: Closed</li>
             </ul>
           </div>

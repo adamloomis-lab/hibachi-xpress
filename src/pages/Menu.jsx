@@ -28,7 +28,7 @@ export default function Menu() {
       <Seo
         path="/menu"
         title="Menu"
-        description="The full Hibachi Xpress menu — hibachi entrées (steak, chicken, shrimp, salmon, scallops), combos, kids meals, appetizers, signature sauces and beverages. Cuyahoga Falls, OH."
+        description="The full Hibachi Xpress menu: hibachi entrées (steak, chicken, shrimp, salmon, scallops), combos, kids meals, appetizers, signature sauces and beverages. Cuyahoga Falls, OH."
         jsonLd={menuSchema}
       />
 
@@ -77,7 +77,7 @@ export default function Menu() {
       <section className="section cta-band">
         <div className="wrap">
           <h2>Ready to Eat?</h2>
-          <p style={{ maxWidth: '46ch', margin: '0 auto 1.4rem' }}>Order online for pickup or delivery — fresh hibachi in minutes.</p>
+          <p style={{ maxWidth: '46ch', margin: '0 auto 1.4rem' }}>Order online for pickup or delivery. Fresh hibachi in minutes.</p>
           <a className="btn btn-ghost" href={business.order.direct} target="_blank" rel="noopener">Order Now</a>
         </div>
       </section>

@@ -93,7 +93,7 @@ export default function Home() {
             <div className="feature">
               <div className="ico"><Icon d={<><path d="M13 2 3 14h7l-1 8 11-12h-7l0-8Z"/></>} /></div>
               <h3>Lightning Fast</h3>
-              <p>Most pickup orders are ready in 15–20 minutes — hibachi without the wait.</p>
+              <p>Most pickup orders are ready in 15-20 minutes. Hibachi without the wait.</p>
             </div>
             <div className="feature">
               <div className="ico"><Icon d={<><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5 2 8h10c0-3 2-5 2-8a7 7 0 0 0-7-7Z"/><path d="M9 21h6"/></>} /></div>
@@ -150,15 +150,15 @@ export default function Home() {
             <h2>Hibachi the Way It Should Be</h2>
             <p>
               Hibachi Xpress brings the energy of the teppanyaki grill to Cuyahoga Falls. Under its
-              welcoming owners, every order is cooked fresh on the flat-top — steak, chicken, shrimp,
+              welcoming owners, every order is cooked fresh on the flat-top: steak, chicken, shrimp,
               salmon and scallops piled high with rice and vegetables.
             </p>
             <p>
               Locals rave about the generous portions, the spotless kitchen, and that homemade YumYum
-              sauce you’ll want on everything. Skip the sit-down wait — grab it hot and fresh to go.
+              sauce you’ll want on everything. Skip the sit-down wait. Grab it hot and fresh to go.
             </p>
             <div className="stats">
-              <div className="stat"><b><CountUp prefix="15–" end={20} /></b><span>min pickup</span></div>
+              <div className="stat"><b><CountUp prefix="15-" end={20} /></b><span>min pickup</span></div>
               <div className="stat"><b><CountUp prefix="$" end={12} suffix="+" /></b><span>full entrées</span></div>
               <div className="stat"><b><CountUp end={6} /></b><span>days a week</span></div>
             </div>
@@ -181,7 +181,7 @@ export default function Home() {
               <div className="review" key={r.name}>
                 <div className="stars" aria-label="5 out of 5 stars">★★★★★</div>
                 <p>“{r.text}”</p>
-                <div className="who">— {r.name}</div>
+                <div className="who">{r.name}</div>
               </div>
             ))}
           </div>

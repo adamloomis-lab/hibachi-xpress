@@ -31,7 +31,7 @@ export default function Locations() {
       body: encode({ 'form-name': 'contact', ...Object.fromEntries(data) }),
     })
       .then(() => { setSent(true); form.reset() })
-      .catch(() => setErr('Something went wrong — please call us at ' + business.phone + '.'))
+      .catch(() => setErr('Something went wrong. Please call us at ' + business.phone + '.'))
   }
 
   return (
@@ -39,7 +39,7 @@ export default function Locations() {
       <Seo
         path="/locations"
         title="Locations & Hours"
-        description={`Visit Hibachi Xpress at ${business.address.full}. Open Tue–Sun 1–10 PM. Get directions, hours and contact info, or send us a message.`}
+        description={`Visit Hibachi Xpress at ${business.address.full}. Open Tue-Sun 1-10 PM. Get directions, hours and contact info, or send us a message.`}
       />
 
       <section className="page-hero">
@@ -47,7 +47,7 @@ export default function Locations() {
         <div className="wrap">
           <div className="eyebrow" style={{ color: '#ffb3bd' }}>Visit Us</div>
           <h1>Locations &amp; Hours</h1>
-          <p>Find us on Munroe Falls Ave in Cuyahoga Falls — grab fresh hibachi to go.</p>
+          <p>Find us on Munroe Falls Ave in Cuyahoga Falls. Grab fresh hibachi to go.</p>
         </div>
       </section>
 
@@ -103,7 +103,7 @@ export default function Locations() {
               </p>
 
               {sent ? (
-                <div className="form-success">Thanks! Your message has been sent — we’ll be in touch soon.</div>
+                <div className="form-success">Thanks! Your message has been sent. We’ll be in touch soon.</div>
               ) : (
                 <form
                   name="contact"

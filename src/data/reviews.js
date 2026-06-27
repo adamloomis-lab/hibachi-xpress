@@ -10,7 +10,7 @@ export const reviews = [
   },
   {
     name: 'Ja’Onteria',
-    text: 'The cook is really sweet — I loved her energy! I was in the parking lot waiting and she came out just to make sure I got my order. Steak hibachi 9/10. I’ll be back to order again.',
+    text: 'The cook is really sweet. I loved her energy! I was in the parking lot waiting and she came out just to make sure I got my order. Steak hibachi 9/10. I’ll be back to order again.',
   },
   {
     name: 'Rajeev J.',

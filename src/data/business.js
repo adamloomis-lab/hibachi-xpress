@@ -23,12 +23,12 @@ export const business = {
   // Tue–Sun 1:00 PM – 10:00 PM, closed Monday
   hours: [
     { day: 'Monday', hours: 'Closed', closed: true },
-    { day: 'Tuesday', hours: '1:00 PM – 10:00 PM' },
-    { day: 'Wednesday', hours: '1:00 PM – 10:00 PM' },
-    { day: 'Thursday', hours: '1:00 PM – 10:00 PM' },
-    { day: 'Friday', hours: '1:00 PM – 10:00 PM' },
-    { day: 'Saturday', hours: '1:00 PM – 10:00 PM' },
-    { day: 'Sunday', hours: '1:00 PM – 10:00 PM' },
+    { day: 'Tuesday', hours: '1:00 PM - 10:00 PM' },
+    { day: 'Wednesday', hours: '1:00 PM - 10:00 PM' },
+    { day: 'Thursday', hours: '1:00 PM - 10:00 PM' },
+    { day: 'Friday', hours: '1:00 PM - 10:00 PM' },
+    { day: 'Saturday', hours: '1:00 PM - 10:00 PM' },
+    { day: 'Sunday', hours: '1:00 PM - 10:00 PM' },
   ],
   // Schema.org openingHours format
   schemaHours: [
