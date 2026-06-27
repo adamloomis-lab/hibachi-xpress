@@ -4,6 +4,7 @@ import Header from './Header.jsx'
 import Footer from './Footer.jsx'
 import CookieBanner from './CookieBanner.jsx'
 import MobileCallBar from './MobileCallBar.jsx'
+import DesktopCtaPill from './DesktopCtaPill.jsx'
 
 function useScrollReveal() {
   const { pathname } = useLocation()
@@ -40,6 +41,7 @@ export default function Layout() {
       </main>
       <Footer />
       <MobileCallBar />
+      <DesktopCtaPill />
       <CookieBanner />
       <ScrollRestoration />
     </>

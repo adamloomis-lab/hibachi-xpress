@@ -1,6 +1,14 @@
 import { useState, useEffect } from 'react'
+import { HelpCircle, UtensilsCrossed, MessageCircle, Phone } from 'lucide-react'
 import Seo from '../components/Seo.jsx'
+import { FluidField, IconCardSelect, SuccessCheck } from '../components/FluidField.jsx'
 import { business, todayStatus } from '../data/business.js'
+
+const TOPICS = [
+  { value: 'General Question', label: 'Question', Icon: HelpCircle },
+  { value: 'Catering', label: 'Catering', Icon: UtensilsCrossed },
+  { value: 'Feedback', label: 'Feedback', Icon: MessageCircle },
+]
 
 const encode = (data) =>
   Object.keys(data)
@@ -11,6 +19,8 @@ export default function Locations() {
   const [status, setStatus] = useState(null)
   const [todayIdx, setTodayIdx] = useState(-1)
   const [sent, setSent] = useState(false)
+  const [firstName, setFirstName] = useState('')
+  const [topic, setTopic] = useState(TOPICS[0].value)
   const [err, setErr] = useState('')
 
   useEffect(() => {
@@ -25,12 +35,14 @@ export default function Locations() {
     e.preventDefault()
     const form = e.target
     const data = new FormData(form)
+    // Capture the submitter's first name before reset for the thank-you.
+    const fn = String(data.get('name') || '').trim().split(/\s+/)[0]
     fetch('/', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
       body: encode({ 'form-name': 'contact', ...Object.fromEntries(data) }),
     })
-      .then(() => { setSent(true); form.reset() })
+      .then(() => { setFirstName(fn); setSent(true); form.reset() })
       .catch(() => setErr('Something went wrong. Please call us at ' + business.phone + '.'))
   }
 
@@ -103,7 +115,14 @@ export default function Locations() {
               </p>
 
               {sent ? (
-                <div className="form-success">Thanks! Your message has been sent. We’ll be in touch soon.</div>
+                <div className="thankyou" role="status">
+                  <SuccessCheck />
+                  <h3>Thank You, {firstName || 'Friend'}!</h3>
+                  <p>Your message is on its way to our kitchen. We will get back to you soon.</p>
+                  <a className="btn btn-primary" href={business.phoneHref}>
+                    <Phone size={17} strokeWidth={2.4} aria-hidden="true" /> Or call us now
+                  </a>
+                </div>
               ) : (
                 <form
                   name="contact"
@@ -111,29 +130,28 @@ export default function Locations() {
                   data-netlify="true"
                   data-netlify-honeypot="bot-field"
                   onSubmit={handleSubmit}
+                  className="fluid-form"
                 >
                   <input type="hidden" name="form-name" value="contact" />
                   <p className="hp">
                     <label>Don’t fill this out: <input name="bot-field" /></label>
                   </p>
-                  <div className="field">
-                    <label htmlFor="name">Name</label>
-                    <input id="name" name="name" type="text" required autoComplete="name" />
-                  </div>
-                  <div className="field">
-                    <label htmlFor="email">Email</label>
-                    <input id="email" name="email" type="email" required autoComplete="email" />
-                  </div>
-                  <div className="field">
-                    <label htmlFor="phone">Phone (optional)</label>
-                    <input id="phone" name="phone" type="tel" autoComplete="tel" />
-                  </div>
-                  <div className="field">
-                    <label htmlFor="message">Message</label>
-                    <textarea id="message" name="message" required />
-                  </div>
+
+                  <IconCardSelect
+                    name="topic"
+                    legend="What can we help with?"
+                    value={topic}
+                    onChange={setTopic}
+                    options={TOPICS}
+                  />
+
+                  <FluidField name="name" label="Name" required autoComplete="name" />
+                  <FluidField name="email" label="Email" type="email" required autoComplete="email" />
+                  <FluidField name="phone" label="Phone (optional)" type="tel" autoComplete="tel" />
+                  <FluidField name="message" label="Message" textarea required />
+
                   {err && <p style={{ color: 'var(--red)' }}>{err}</p>}
-                  <button type="submit" className="btn btn-primary" style={{ width: '100%' }}>Send Message</button>
+                  <button type="submit" className="btn btn-primary btn-sheen" style={{ width: '100%' }}>Send Message</button>
                 </form>
               )}
             </div>
