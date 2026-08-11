@@ -4,6 +4,10 @@ import { business, SITE_URL } from '../data/business.js'
 import { favorites } from '../data/menu.js'
 import { reviews } from '../data/reviews.js'
 import CountUp from '../components/CountUp.jsx'
+import LazyVideo from '../components/LazyVideo.jsx'
+import Faq from '../components/Faq.jsx'
+import JoinBand from '../components/JoinBand.jsx'
+import Noren from '../components/Noren.jsx'
 
 const restaurantSchema = {
   '@context': 'https://schema.org',
@@ -141,9 +145,7 @@ export default function Home() {
       <section className="section">
         <div className="wrap split">
           <div className="media" data-reveal="left">
-            <video autoPlay muted loop playsInline poster="/photos/combo-hibachi.webp" aria-hidden="true">
-              <source src="/media/plate.mp4" type="video/mp4" />
-            </video>
+            <LazyVideo src="/media/plate.mp4" poster="/photos/combo-hibachi.webp" />
           </div>
           <div data-reveal="right">
             <div className="eyebrow">About Us</div>
@@ -191,11 +193,17 @@ export default function Home() {
         </div>
       </section>
 
+      {/* FAQ */}
+      <Faq />
+
+      {/* JOIN + CATERING */}
+      <JoinBand />
+
+      <Noren dark />
+
       {/* SIZZLE BAND */}
       <section className="sizzle">
-        <video autoPlay muted loop playsInline poster="/photos/steak-hibachi.webp" aria-hidden="true">
-          <source src="/media/sizzle.mp4" type="video/mp4" />
-        </video>
+        <LazyVideo className="sizzle-video" src="/media/sizzle.mp4" poster="/photos/steak-hibachi.webp" />
         <div className="wrap" data-reveal="zoom">
           <h2 style={{ color: '#fff' }}>Hungry Yet?</h2>
           <p style={{ color: '#f1e9df', maxWidth: '46ch', margin: '0 auto 1.4rem' }}>

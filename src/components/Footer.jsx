@@ -13,7 +13,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4>Explore</h4>
+            <h3>Explore</h3>
             <ul>
               <li><Link to="/menu">Menu</Link></li>
               <li><Link to="/order">Order Online</Link></li>
@@ -22,7 +22,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4>Visit Us</h4>
+            <h3>Visit Us</h3>
             <ul>
               <li><a href={business.mapsLink} target="_blank" rel="noopener">{business.address.street}</a></li>
               <li>{business.address.city}, {business.address.state} {business.address.zip}</li>
@@ -31,7 +31,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4>Hours</h4>
+            <h3>Hours</h3>
             <ul>
               <li>Tue - Sun</li>
               <li>1:00 PM - 10:00 PM</li>

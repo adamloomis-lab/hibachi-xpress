@@ -8,6 +8,7 @@ export default function Seo({ title, description, path = '/', image = '/og-image
   const desc = description || business.description
   return (
     <Head>
+      <meta charSet="utf-8" />
       <title>{fullTitle}</title>
       <meta name="description" content={desc} />
       <link rel="canonical" href={url} />

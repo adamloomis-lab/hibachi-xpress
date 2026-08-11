@@ -108,7 +108,7 @@ export default function Locations() {
               style={{ marginBottom: '1.4rem' }}
             />
 
-            <div className="info-card">
+            <div className="info-card" id="contact" style={{ scrollMarginTop: '90px' }}>
               <h3 style={{ marginBottom: '0.3rem' }}>Send Us a Message</h3>
               <p className="form-note" style={{ marginBottom: '1.2rem' }}>
                 Questions, catering, or feedback? We’ll get back to you. For fastest service, call <a href={business.phoneHref}>{business.phone}</a>.
