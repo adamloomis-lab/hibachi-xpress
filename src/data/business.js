@@ -20,9 +20,9 @@ export const business = {
   },
   geo: { lat: 41.1339, lng: -81.4846 },
   priceRange: '$$',
-  // Tue–Sun 1:00 PM – 10:00 PM, closed Monday
+  // Monday 3:00 PM – 10:00 PM; Tue–Sun 1:00 PM – 10:00 PM
   hours: [
-    { day: 'Monday', hours: 'Closed', closed: true },
+    { day: 'Monday', hours: '3:00 PM - 10:00 PM' },
     { day: 'Tuesday', hours: '1:00 PM - 10:00 PM' },
     { day: 'Wednesday', hours: '1:00 PM - 10:00 PM' },
     { day: 'Thursday', hours: '1:00 PM - 10:00 PM' },
@@ -32,6 +32,7 @@ export const business = {
   ],
   // Schema.org openingHours format
   schemaHours: [
+    'Mo 15:00-22:00',
     'Tu-Su 13:00-22:00',
   ],
   rating: { value: 3.7, count: 69 },
@@ -57,11 +58,11 @@ export const business = {
 // Today-aware open/closed helper (client-side only)
 export function todayStatus(now = new Date()) {
   const dow = now.getDay() // 0 Sun .. 6 Sat
-  if (dow === 1) return { open: false, label: 'Closed today' }
   const mins = now.getHours() * 60 + now.getMinutes()
-  const open = 13 * 60
+  const open = (dow === 1 ? 15 : 13) * 60 // Monday opens 3:00 PM, else 1:00 PM
   const close = 22 * 60
-  if (mins < open) return { open: false, label: 'Opens at 1:00 PM' }
+  const openLabel = dow === 1 ? 'Opens at 3:00 PM' : 'Opens at 1:00 PM'
+  if (mins < open) return { open: false, label: openLabel }
   if (mins >= close) return { open: false, label: 'Closed for the day' }
   return { open: true, label: 'Open now · until 10:00 PM' }
 }

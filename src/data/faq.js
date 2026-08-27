@@ -21,7 +21,7 @@ export const faqs = [
   },
   {
     q: 'What are your hours?',
-    a: 'We are open Tuesday through Sunday, 1:00 PM to 10:00 PM. We are closed on Mondays.',
+    a: 'We are open Monday 3:00 PM to 10:00 PM, and Tuesday through Sunday 1:00 PM to 10:00 PM.',
   },
   {
     q: 'Can you handle large or catering orders?',

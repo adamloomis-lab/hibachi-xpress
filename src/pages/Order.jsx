@@ -78,7 +78,7 @@ export default function Order() {
           </div>
 
           <p className="center form-note" style={{ marginTop: '1.6rem' }}>
-            Hours: Tue-Sun, 1:00 PM - 10:00 PM · Closed Mondays · <Link to="/menu">View the menu</Link>
+            Hours: Mon 3-10 PM · Tue-Sun 1-10 PM · <Link to="/menu">View the menu</Link>
           </p>
         </div>
       </section>

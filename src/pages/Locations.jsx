@@ -51,7 +51,7 @@ export default function Locations() {
       <Seo
         path="/locations"
         title="Locations & Hours"
-        description={`Visit Hibachi Xpress at ${business.address.full}. Open Tue-Sun 1-10 PM. Get directions, hours and contact info, or send us a message.`}
+        description={`Visit Hibachi Xpress at ${business.address.full}. Open Mon 3-10 PM, Tue-Sun 1-10 PM. Get directions, hours and contact info, or send us a message.`}
       />
 
       <section className="page-hero">

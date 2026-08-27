@@ -33,9 +33,8 @@ export default function Footer() {
           <div>
             <h3>Hours</h3>
             <ul>
-              <li>Tue - Sun</li>
-              <li>1:00 PM - 10:00 PM</li>
-              <li>Monday: Closed</li>
+              <li>Mon: 3:00 PM - 10:00 PM</li>
+              <li>Tue - Sun: 1:00 PM - 10:00 PM</li>
             </ul>
           </div>
         </div>

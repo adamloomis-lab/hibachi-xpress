@@ -113,7 +113,7 @@ export default function Header() {
           </a>
           <div>
             <Clock size={18} strokeWidth={2.2} aria-hidden="true" />
-            <span>{status ? status.label : 'Tue to Sun, 1:00 PM to 10:00 PM'}</span>
+            <span>{status ? status.label : 'Open 7 days · Mon 3-10 PM, Tue-Sun 1-10 PM'}</span>
           </div>
         </div>
       </div>

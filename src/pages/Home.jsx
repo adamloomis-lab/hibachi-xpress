@@ -162,7 +162,7 @@ export default function Home() {
             <div className="stats">
               <div className="stat"><b><CountUp prefix="15-" end={20} /></b><span>min pickup</span></div>
               <div className="stat"><b><CountUp prefix="$" end={12} suffix="+" /></b><span>full entrées</span></div>
-              <div className="stat"><b><CountUp end={6} /></b><span>days a week</span></div>
+              <div className="stat"><b><CountUp end={7} /></b><span>days a week</span></div>
             </div>
             <div style={{ marginTop: '1.6rem' }}>
               <Link to="/locations" className="btn btn-dark">Find Us &amp; Hours</Link>
